@@ -1,0 +1,2 @@
+# Keep vCard CRLF line endings exactly as written (the vCard spec requires CRLF)
+*.vcf -text
